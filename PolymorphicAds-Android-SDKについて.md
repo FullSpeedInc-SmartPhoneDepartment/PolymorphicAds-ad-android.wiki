@@ -95,4 +95,4 @@ polymorphicads
 
 ****
 
-[効果計測用SDKはこちら（TODO）]()
+[効果計測用SDKはこちら](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-android)
