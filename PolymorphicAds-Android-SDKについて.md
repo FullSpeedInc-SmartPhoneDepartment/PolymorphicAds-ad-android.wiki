@@ -76,7 +76,7 @@ polymorphicads
 <a href="https://www.polymorphicads.jp/contact.html" target="_blank">お問い合わせフォーム</a>
 <pre>
 お問い合わせフォームよりご連絡ください。
- ※お問い合わせ時には、メディア登録名、ユニットid、SDK バージョン番号を情報として頂ければ幸いです。
+ ※ お問い合わせ時には、メディア登録名、ユニットid、SDK バージョン番号を情報として頂ければ幸いです。
 </pre>
 
 ****
