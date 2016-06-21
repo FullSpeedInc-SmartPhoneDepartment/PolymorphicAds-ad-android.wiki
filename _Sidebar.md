@@ -24,11 +24,11 @@
 * ダブルバナー広告（作成中）
 
 ##### ネイディブ広告
-* カルーセル広告
-* インフィード広告
+* [カルーセル広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%82%AB%E3%83%AB%E3%83%BC%E3%82%BB%E3%83%AB%E5%BA%83%E5%91%8A)
+* [インフィード広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%BC%E3%83%89%E5%BA%83%E5%91%8A)
 
 ##### その他
-* お問い合わせ
-* プライバシポリシー
-* オプトアウトページ
-* 効果測定用SDK
+* [お問い合わせ](https://www.polymorphicads.jp/contact.html)
+* [プライバシポリシー](http://www.fullspeed.co.jp/privacy/)
+* [オプトアウトページ](https://www.polymorphicads.jp/privacy.html)
+* [効果測定用SDK](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-android)
