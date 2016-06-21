@@ -27,7 +27,7 @@ polymorphicads
 </pre>
 
 <pre>
-● PolymorphicAds SDKの取得
+● PolymorphicAds Android SDKの取得
 管理画面の"SDKダウンロード"からSDKをダウンロードしてください。
 
  ※ 審査待ちの状態でも、SDKダウンロード、ユニットidの取得ができます。
@@ -44,9 +44,9 @@ polymorphicads
 ***
 
 
-##### PolymorphicAds SDKの組み込みについて
+##### PolymorphicAds Android SDKの組み込みについて
 
-* [`build.gradle`設定方法](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/build.gradle-%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95%EF%BC%88%E3%81%82%E3%81%A8%E3%81%A7URL%E4%BF%AE%E6%AD%A3%EF%BC%89)
+* [build.gradle 設定方法](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/build.gradle-%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95%EF%BC%88%E3%81%82%E3%81%A8%E3%81%A7URL%E4%BF%AE%E6%AD%A3%EF%BC%89)
 
 ***
 
