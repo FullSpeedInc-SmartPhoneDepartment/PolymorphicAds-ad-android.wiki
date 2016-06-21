@@ -46,7 +46,7 @@ polymorphicads
 
 ##### PolymorphicAds SDKの組み込みについて
 
-* [`build.gradle`設定方法(TODO）]()
+* [`build.gradle`設定方法](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/build.gradle-%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
 
 ***
 
