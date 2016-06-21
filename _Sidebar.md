@@ -2,7 +2,7 @@
 ##### SDKについて
 
 ##### SDK組込
-* `build.gradle`設定方法
+* build.gradle 設定方法
 
 ##### 共通仕様
 * パーミッション設定
