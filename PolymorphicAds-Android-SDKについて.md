@@ -52,7 +52,9 @@ polymorphicads
 
 
 **共通仕様**
-* [ライブラリ利用時のパーミッション設定](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E5%88%A9%E7%94%A8%E6%99%82%E3%81%AE%E5%85%B1%E9%80%9A%E8%A8%AD%E5%AE%9A)  
+* [ライブラリ利用時のパーミッション設定](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E5%88%A9%E7%94%A8%E6%99%82%E3%81%AE%E5%85%B1%E9%80%9A%E8%A8%AD%E5%AE%9A)
+* [広告表示の基本](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E5%BA%83%E5%91%8A%E8%A1%A8%E7%A4%BA%E6%96%B9%E6%B3%95)
+* [コールバックの種類](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF%E3%81%AE%E7%A8%AE%E9%A1%9E)
 
 **動画広告**
 * [動画リワード(完全視聴型動画広告)](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E5%8B%95%E7%94%BB%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89%EF%BC%88%E5%AE%8C%E5%85%A8%E8%A6%96%E8%81%B4%E5%9E%8B%E5%8B%95%E7%94%BB%E5%BA%83%E5%91%8A%EF%BC%89)
