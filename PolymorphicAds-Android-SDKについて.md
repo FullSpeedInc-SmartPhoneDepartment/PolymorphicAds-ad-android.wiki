@@ -9,7 +9,8 @@ Android 4.0 (Ice Cream Sandwich) 以上
 
 
 ##### 前提
-Androidプロジェクトに下記のModuleを追加する必要があります。
+Androidプロジェクトに下記のライブラリを追加する必要があります。  
+（追加方法については、次節をご参照ください。）
 <pre>
 polymorphicads
 </pre>
@@ -43,7 +44,7 @@ polymorphicads
 ***
 
 
-##### PolymorphicAds SDKの組み込み
+##### PolymorphicAds SDKの組み込みについて
 
 * [`build.gradle`設定方法(TODO）]()
 
@@ -51,7 +52,7 @@ polymorphicads
 
 
 **共通設定**
-* [フレームワーク利用時の共通設定（TODO）]()  
+* [ライブラリ利用時の共通設定（TODO）]()  
 
 **動画広告**
 * [拡大可能動画広告（TODO）]()
