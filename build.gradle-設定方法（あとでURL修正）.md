@@ -8,7 +8,7 @@ repositories {
 }
 ```
 
-次に、`build.gradle`の`dependencies`に本SDKの情報を追加します。
+次に、`build.gradle`の`dependencies`にSDKの情報を追加します。
 
 ```
 dependencies {
