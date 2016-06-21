@@ -1,0 +1,87 @@
+### PolymorphicAds Android SDKについて
+
+##### 対応環境について
+<pre>
+iOS 7.0 以上
+それ以外のバージョンに関しては動作保証対象外となります。
+</pre>
+
+##### 前提
+XCODEプロジェクトに以下のFrameworkを追加する必要があります。
+<pre>
+ CoreLocation.framework
+ AdSupport.framework
+ CoreTelephony.framework
+ SystemConfiguration.framework
+</pre>
+
+※CoreLocation使用のため、iOS8.0以降ではinfo.plistにNSLocationWhenInUseUsageDescriptionの定義がないと広告が正常に表示されませんでしたが、SDKバージョン1.1.2(6)以降ではNSLocationWhenInUseUsageDescriptionがなくても表示されるようになりました。
+
+##### 事前準備
+<pre>
+●広告枠の設定
+管理画面からメディア登録/広告枠の作成を行い、"ユニットid"を取得ください。
+(https://www.polymorphicads.jp/media/login)
+　※メディアのご登録には弊社にて登録審査を実施させて頂きます。
+　　(3営業日以内に審査が完了しない場合は、大変お手数ですがお問い合わせください。）
+</pre>
+<pre>
+●PolymorphicAds SDKの取得
+管理画面の"SDKダウンロード"からSDKをダウンロードしてください。
+　※審査待ちの状態でも、SDKダウンロード、ユニットidの取得ができます。
+</pre>
+
+##### ご注意
+
+* ７日間インプレッションが発生しなかった広告ユニットは自動的に配信停止になります。お客様には配信停止の１日前と配信停止時にメールにてお知らせしています。配信を再開するときは管理画面からステータスを更新することで再開できます。（配信停止までの期間は変更されることがありますのでご承知ください）
+
+***
+
+##### PolymorphicAds SDKの組み込み
+
+* [手動でSDKを追加する(作成中）](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E6%89%8B%E5%8B%95%E3%81%A7SDK%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
+* [CocoaPodsからSDKを追加する](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/cocoaPods%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%A6%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
+
+***
+
+**共通設定**
+* [フレームワーク利用時の共通設定](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF%E5%88%A9%E7%94%A8%E6%99%82%E3%81%AE%E5%85%B1%E9%80%9A%E8%A8%AD%E5%AE%9A)  
+
+
+#####動画広告
+* [拡大可能動画広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E6%8B%A1%E5%A4%A7%E5%8F%AF%E8%83%BD%E5%8B%95%E7%94%BB%E5%BA%83%E5%91%8A)
+* [動画リワード(完全視聴型動画広告)](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E5%8B%95%E7%94%BB%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89)
+* [レクタングル動画広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%B3%E3%82%B0%E3%83%AB%E5%8B%95%E7%94%BB%E5%BA%83%E5%91%8A)
+
+**静止画広告**
+* [バナー広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A)
+* [インタースティシャル広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%AB%E5%BA%83%E5%91%8A)
+* [スライドイン広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%A4%E3%83%B3%E5%BA%83%E5%91%8A)
+* [ポップアップ広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E5%BA%83%E5%91%8A)
+
+**ネイディブ広告**
+* [カルーセル広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%82%AB%E3%83%AB%E3%83%BC%E3%82%BB%E3%83%AB%E5%BA%83%E5%91%8A)
+* [インフィード広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%BC%E3%83%89%E5%BA%83%E5%91%8A)
+
+***
+
+
+##### お問い合わせ
+<a href="https://www.polymorphicads.jp/contact.html" target="_blank">お問い合わせフォーム</a>
+<pre>
+お問い合わせフォームよりご連絡ください。
+ ※お問い合わせ時には、メディア登録名、ユニットid、SDK バージョン番号を情報として頂ければ幸いです。
+</pre>
+
+****
+
+##### プライバシーポリシーについて
+<a href="http://www.fullspeed.co.jp/privacy/" target="_blank">プライバシーポリシー</a>
+
+##### オプトアウトについて
+<a href="https://www.polymorphicads.jp/privacy.html" target="_blank">オプトアウトページ</a>
+
+****
+
+[効果計測用SDKはこちら](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-iOS)
+
