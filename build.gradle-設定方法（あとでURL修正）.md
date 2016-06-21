@@ -2,7 +2,7 @@
 
 `build.gradle`の`repositories`に`maven`リポジトリを追加します。
 
-```
+```gradle
 repositories {
     maven { url 'ここにhttps://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/ここに追記！！' }
 }
@@ -10,7 +10,7 @@ repositories {
 
 次に、`build.gradle`の`dependencies`にSDKの情報を追加します。
 
-```
+```gradle
 dependencies {
     // 省略
 
