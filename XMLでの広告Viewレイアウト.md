@@ -6,8 +6,8 @@ XMLファイルにて`PolymorphicAdsContainer`を追加することで、任意�
 #### 定義サンプル
 `<jp.co.fullspeed.polymorphicads.PolymorphicAdsContainer/>`タグを用いてレイアウトしてください。
 
-
-##### （例）
+<br>
+（例）
 ```xml
 <jp.co.fullspeed.polymorphicads.PolymorphicAdsContainer
     android:id="@+id/ad_container"
