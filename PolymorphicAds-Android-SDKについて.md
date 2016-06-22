@@ -15,6 +15,8 @@ Androidプロジェクトに下記のライブラリを追加する必要があ�
 polymorphicads
 </pre>
 
+また、本SDKの利用時には、`AppCompatActivity`を継承した`Activity`を利用してください。
+
 
 ##### 事前準備
 <pre>
