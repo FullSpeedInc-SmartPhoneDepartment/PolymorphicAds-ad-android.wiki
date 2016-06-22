@@ -1,4 +1,4 @@
-### SDK導入のための`build.gradle`設定
+#### SDK導入のための`build.gradle`設定
 
 `build.gradle`の`repositories`に`maven`リポジトリを追加します。
 
