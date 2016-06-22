@@ -18,3 +18,18 @@ dependencies {
     compile 'jp.co.fs.sp:polymorphicads-ad-sdk:1.0.0ここのVersion確認！！'
 }
 ```
+
+#### 依存ライブラリの導入
+本SDKは広告SDKであること、サポートライブラリ対応を行っているため、下記のライブラリを`dependencies`に追加してください。
+
+```gradle
+dependencies {
+    // 省略
+
+    // AppCompatActivity利用
+    compile 'com.android.support:appcompat-v7:23.4.0'
+    // Google Mobile Ads利用
+    compile 'com.google.android.gms:play-services-ads:9.0.0'
+}
+
+```
