@@ -54,6 +54,7 @@ AppCompatActivity
 ##### PolymorphicAds Android SDKの組み込みについて
 
 * [build.gradle 設定方法](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/build.gradle-%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
+* [テストモード設定方法](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%83%86%E3%82%B9%E3%83%88%E3%83%A2%E3%83%BC%E3%83%89%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
 
 ***
 
