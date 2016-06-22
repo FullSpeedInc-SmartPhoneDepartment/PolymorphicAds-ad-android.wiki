@@ -12,7 +12,7 @@ Android 4.0 (Ice Cream Sandwich) 以上
 Androidプロジェクトに下記のライブラリを追加する必要があります。  
 （追加方法については、次節をご参照ください。）
 <pre>
-polymorphicads
+polymorphicads-ad-sdk
 </pre>
 
 また、本SDKの利用時には、
