@@ -1,6 +1,5 @@
 #### XMLファイルへの実装方法
-XMLファイルにて`PolymorphicAdsContainer`を追加することで、任意の位置に広告を表示することができます。
-
+XMLファイルにて`PolymorphicAdsContainer`を追加することで、任意の位置に広告を表示することができます。  
 `PolymorphicAds#init`メソッドにおいて、リソースIDの指定が必要なため、必ず`id`を付与してください。
 
 
