@@ -1,6 +1,6 @@
 ##### SDKについて
 * [日本語](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/PolymorphicAds-Android-SDK%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-* English
+* English（Coming soon）
 
 ##### 組込方法
 * [build.gradle 設定方法](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/build.gradle-%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
