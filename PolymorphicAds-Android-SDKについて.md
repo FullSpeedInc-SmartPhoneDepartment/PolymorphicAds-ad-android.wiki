@@ -76,7 +76,7 @@ AppCompatActivity
 * [インタースティシャル広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%AB%E5%BA%83%E5%91%8A)
 * [スライドイン広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%A4%E3%83%B3%E5%BA%83%E5%91%8A)
 * [ポップアップ広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E5%BA%83%E5%91%8A)
-* ツインパネル広告（作成中）
+* [ツインパネル広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%83%84%E3%82%A4%E3%83%B3%E3%83%91%E3%83%8D%E3%83%AB%E5%BA%83%E5%91%8A)
 * ダブルバナー広告（作成中）
 
 **ネイディブ広告**
