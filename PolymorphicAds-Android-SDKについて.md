@@ -87,6 +87,11 @@ AppCompatActivity
 ***
 
 
+##### 動画メディエーションについて
+
+****
+
+
 ##### お問い合わせ
 <a href="https://www.polymorphicads.jp/contact.html" target="_blank">お問い合わせフォーム</a>
 <pre>
