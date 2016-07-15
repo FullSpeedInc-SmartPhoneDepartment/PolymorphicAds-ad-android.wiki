@@ -28,8 +28,6 @@ dependencies {
 
     // サポートライブラリ利用
     compile 'com.android.support:appcompat-v7:23.4.0'
-    compile 'com.android.support:support-v13:23.4.0'
-    compile 'com.android.support:support-v4:23.4.0'
     // Google Mobile Ads利用
     compile 'com.google.android.gms:play-services-ads:9.2.0'
 }
