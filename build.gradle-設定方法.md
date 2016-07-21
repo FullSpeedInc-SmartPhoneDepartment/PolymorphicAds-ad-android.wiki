@@ -15,7 +15,7 @@ dependencies {
     // 省略
 
     // PolymorphicAds Android SDK
-    compile 'jp.co.fs.sp:polymorphicads-ad-sdk:1.0.0ここのVersion確認！！'
+    compile 'jp.co.fs.sp:polymorphicads-ad-sdk:1.0.0'
 }
 ```
 
