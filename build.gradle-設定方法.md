@@ -4,7 +4,7 @@
 
 ```gradle
 repositories {
-    maven { url 'https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/' }
+    maven { url 'https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/raw/master/maven-repo' }
 }
 ```
 
@@ -15,7 +15,7 @@ dependencies {
     // 省略
 
     // PolymorphicAds Android SDK
-    compile 'jp.co.fs.sp:polymorphicads-ad-sdk:1.0.0'
+    compile 'jp.co.fs.sp:polymorphicads-ad-sdk:1.0.0@aar'
 }
 ```
 ※'jp.co.fs.sp:polymorphicads-ad-sdk:1.0.0' ここのバージョン番号を対応するものに変更してください
