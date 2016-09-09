@@ -15,10 +15,10 @@ dependencies {
     // 省略
 
     // PolymorphicAds Android SDK
-    compile 'jp.co.fs.sp:polymorphicads-ad-sdk:1.0.2@aar'
+    compile 'jp.co.fs.sp:polymorphicads-ad-sdk:1.0.4@aar'
 }
 ```
-※'jp.co.fs.sp:polymorphicads-ad-sdk:1.0.2' ここのバージョン番号を対応するものに変更してください
+※'jp.co.fs.sp:polymorphicads-ad-sdk:1.0.4' ここのバージョン番号を対応するものに変更してください
 
 #### 依存ライブラリの導入
 本SDKは広告SDKであること、サポートライブラリ対応を行っているため、下記のライブラリを`dependencies`に追加してください。
