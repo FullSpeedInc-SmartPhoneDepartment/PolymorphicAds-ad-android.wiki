@@ -30,13 +30,8 @@
 * [ダブルサイズバナー広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%82%B5%E3%82%A4%E3%82%BA%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A)
 
 ##### ネイディブ広告
-* カルーセル広告(Coming Soon)
-* インフィード広告(Coming Soon)
-
-<!--
 * [カルーセル広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%82%AB%E3%83%AB%E3%83%BC%E3%82%BB%E3%83%AB%E5%BA%83%E5%91%8A)
 * [インフィード広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-android/wiki/%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%BC%E3%83%89%E5%BA%83%E5%91%8A)
--->
 
 ##### その他
 * [お問い合わせ](https://www.polymorphicads.jp/contact.html)
