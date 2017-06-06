@@ -106,7 +106,7 @@ AppCompatActivity
 
 
 ##### プライバシーポリシーについて
-<a href="http://www.fullspeed.co.jp/privacy/" target="_blank">プライバシーポリシー</a>
+<a href="https://www.calmbold.co.jp/outline.html" target="_blank">プライバシーポリシー</a>
 
 
 ##### オプトアウトについて
